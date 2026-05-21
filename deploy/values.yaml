@@ -1,0 +1,13 @@
+auth:
+  database: blazzer
+  username: admin
+  password: admin
+
+image:
+  repository: bitnamilegacy/postgresql
+volumePermissions:
+  image:
+    repository: bitnamilegacy/os-shell
+metrics:
+  image:
+    repository: bitnamilegacy/postgres-exporter
